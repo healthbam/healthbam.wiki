@@ -6,6 +6,7 @@
 * [Development Guide](Development-Guide)
     * [Team Management](Team-Management)
     * [Contributing](Contributing)
+    * [Issue Tracking](Issue-Tracking)
 * [User Stories](User-Stories)
 * [User Interface Design](User-Interface-Design)
 * [Software Components](Software-Components)

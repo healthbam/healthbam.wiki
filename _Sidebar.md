@@ -3,6 +3,7 @@
 * [Installation Guide](Installation-Guide)
 * [Sustainability Plan](Sustainability-Plan)
 * [Development Guide](Development-Guide)
+* [User Interface Design](User-Interface-Design)
 * [Software Components](Software-Components)
     * [Client](Client-Overview)
     * [Server](Server-Overview)

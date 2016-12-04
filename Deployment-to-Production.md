@@ -8,3 +8,5 @@ Assuming the changes that are ready to be deployed are what is currently merged 
 ensure that "master" is the selected branch, and then click the "Deploy Branch" button.
 This will build and deploy the code on the master branch to the hmhbga heroku server.
 There may be up to a few minutes of downtime while this occurs.
+
+[![Heroku deployment](resources/HerokuDeploy.png "Heroku deployment")](resources/HerokuDeploy.png)

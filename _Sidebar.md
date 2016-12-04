@@ -2,5 +2,6 @@
 * [Installation Guide](Installation-Guide)
 * [Software Components](Software-Components)
     * [Client Overview](Client-Overview)
+    * [Server Overview](Server-Overview)
 * [Sustainability Plan](Sustainability-Plan)
 * [User Manual](User-Manual)

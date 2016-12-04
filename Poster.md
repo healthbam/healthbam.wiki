@@ -1,2 +1,2 @@
 
-[![alt text](resources/Poster.png "Poster")](resources/Poster.pdf)
+[![Poster](resources/Poster.png "Poster")](resources/Poster.pdf)

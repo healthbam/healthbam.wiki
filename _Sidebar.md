@@ -1,6 +1,6 @@
 * [Home]()
 * [Installation Guide](Installation-Guide)
 * [Software Components](Software-Components)
-    * [Front-end Overview](Software:-Front-end-Overview)
+    * [Client Overview](Client-Overview)
 * [Sustainability Plan](Sustainability-Plan)
 * [User Manual](User-Manual)

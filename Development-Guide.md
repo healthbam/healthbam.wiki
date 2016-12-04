@@ -1,2 +1,2 @@
-[Team Management](Team-Management)
-[Contributing](Contributing)
+* [Team Management](Team-Management)
+* [Contributing](Contributing)

@@ -1,5 +1,5 @@
 * [Home]()
-* [Installation Guide]()
+* [Installation Guide](Installation-Guide)
 * [Software Components]()
     * [Front-end Overview]()
 * [Sustainability Plan]()

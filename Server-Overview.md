@@ -17,7 +17,7 @@ The Controller classes represent an interface to the client.  They are supportin
 
 The Service classes contain all of the business logic in the server.  This includes all server input validation, data manipulation, and authorization/privilege checking.
 
-The DAO interfaces are the interface to the database.  The implementation of them is provided by convention by a Spring Data and JPA: http://docs.spring.io/spring-data/jpa/docs/1.4.0.RELEASE/reference/html/jpa.repositories.html#jpa.query-methods.query-creation
+The DAO interfaces are the interface to the database.  The implementation of them is provided by convention by Spring Data and JPA: http://docs.spring.io/spring-data/jpa/docs/1.4.0.RELEASE/reference/html/jpa.repositories.html#jpa.query-methods.query-creation
 
 A subset of KML (https://en.wikipedia.org/wiki/Keyhole_Markup_Language) was implemented in JAXB to support the map features we needed in `org.hmhb.kml.jaxb`.  I chose to make these objects immutable in the hope that they could be cached because we never read in XML, but only send it out to the caller.  JAXB requires getters, setters, and a no-arg constructor.  I implemented empty setters and empty no-arg constructors to satisfy it.  I didn't end up caching the results, so looking back, I probably just should have used simple getters and setters.
 

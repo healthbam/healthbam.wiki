@@ -19,7 +19,7 @@ The Service classes contain all of the business logic in the server.  This inclu
 
 The DAO interfaces are the interface to the database.  The implementation of them is provided by convention by Spring Data and JPA: http://docs.spring.io/spring-data/jpa/docs/1.4.0.RELEASE/reference/html/jpa.repositories.html#jpa.query-methods.query-creation
 
-A subset of KML (https://en.wikipedia.org/wiki/Keyhole_Markup_Language) was implemented in JAXB to support the map features we needed in `org.hmhb.kml.jaxb`.  I chose to make these objects immutable in the hope that they could be cached because we never read in XML, but only send it out to the caller.  JAXB requires getters, setters, and a no-arg constructor.  I implemented empty setters and empty no-arg constructors to satisfy it.  I didn't end up caching the results, so looking back, I probably just should have used simple getters and setters.
+A subset of KML (https://en.wikipedia.org/wiki/Keyhole_Markup_Language) was implemented in JAXB to support the map features we needed in `org.hmhb.kml.jaxb`.  We chose to make these objects immutable in the hope that they could be cached because we never read in XML, but only send it out to the caller.  JAXB requires getters, setters, and a no-arg constructor.  We implemented empty setters and empty no-arg constructors to satisfy it.  We didn't end up caching the results, so looking back, we probably just should have used simple getters and setters.
 
 There are a few Servlet Filters and Spring Configuration classes tying together a few complicated things like authentication and JAXB.  You can see Spring Boot docs for details on how Spring config works: http://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-configuration-classes.html
 
@@ -32,4 +32,4 @@ All public methods should have javadocs.  Any complicated non-obvious code shoul
 
 ## Correctness and maintainability
 
-Our unit tests are implemented with JUnit and Mockito.  All significant code should be unit tested if feasible.  Non-significant code like getters & setters is usually not worth it.  Some code exists that isn't feasible to unit test (eg. code that is forced to use static methods like GeocodingApi.geocode).  You should do what you can to minimize the un-testable code.
+Our unit tests are implemented with JUnit and Mockito.  All significant code should be unit tested if feasible.  Non-significant code like getters & setters is usually not worth it.  Some code exists that isn't feasible to unit test (eg. code that is forced to use static methods like GeocodingApi.geocode).  The un-testable code should be minimized as much as possible.

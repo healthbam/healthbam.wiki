@@ -3,9 +3,11 @@
 1. Go to https://console.developers.google.com
 2. Create a project
 3. In that project, Enable APIs for:
+
 * Google Maps Javascript API
 * Google Maps Geocoding API
 * Google+ API
+
 4. In that project, go to Credentials
 5. Create API key
 6. Edit the API key created and select None for Key restriction (this API key will be configured in GOOGLE_GEOCODE_CLIENT_ID in Heroku)

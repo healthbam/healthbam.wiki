@@ -1,4 +1,5 @@
 * [Home]()
+* [Poster](Poster)
 * [User Manual](User-Manual)
 * [Installation Guide](Installation-Guide)
 * [Sustainability Plan](Sustainability-Plan)

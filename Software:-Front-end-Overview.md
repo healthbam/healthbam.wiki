@@ -1,20 +1,12 @@
-# Overview
+# Organization
 
-## Back-end
-
-TODO
-
-## Front-end
-
-### Organization
-
-#### Folder structure
+## Folder structure
 
 The front-end JavaScript code is located under the `client` directory in the root of the repository.
 The production code is all under `client/src/main`.
 The unit tests are located in a mirrored folder hierarchy under `client/src/test`.
 
-#### Module structure
+## Module structure
 
 Each stand-alone component of software in the front-end code exists as an angular `module`.
 Each angular module is located in its own folder under `client/src/main/webjar`.
@@ -38,9 +30,9 @@ The modules **must** be defined in a `*.module.js` file in order to be defined b
 they are used.
 The gulp build includes module files before others to guarantee they are defined before usages.
 
-### Quality
+# Quality
 
-#### Consistency
+## Consistency
 
 Code quality and consistency is guaranteed through the use of ESLint.
 Strict ESLint configuration is set in the eslintConfig variable inside `client/package.json`.
@@ -52,7 +44,7 @@ The gulp build process runs the ESLint rules against the front-end code to ensur
 from the established coding style are identified and corrected before they can be introduced
 into the codebase.
 
-#### Correctness and maintainability
+## Correctness and maintainability
 
 All parts of the front-end code are unit tested with a suite of Jasmine tests.
 The gulp build process runs the jasmine unit tests with Karma to ensure any incorrect

@@ -11,6 +11,8 @@
 
 * [Java](http://docs.oracle.com/javase/tutorial/index.html)
 * [Spring Boot](https://projects.spring.io/spring-boot/)
+* [Spring Web MVC](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html)
+* [Spring Data](http://projects.spring.io/spring-data/)
 * [JPA](https://en.wikibooks.org/wiki/Java_Persistence) ([Hibernate](http://hibernate.org/))
 * [PostgreSQL](https://www.postgresql.org/)
 * [JWT](https://jwt.io/)

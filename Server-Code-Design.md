@@ -1,6 +1,6 @@
 # Cloud Architecture Diagram
 
-* [Architecture](resources/architecture-diagrams/Architecture-Diagram.jpg)
+* [System Architecture](System-Architecture)
 
 # Sequence Diagrams
 

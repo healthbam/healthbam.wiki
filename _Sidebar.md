@@ -14,4 +14,5 @@
 * [Software Components](Software-Components)
     * [Client](Client-Overview)
     * [Server](Server-Overview)
+        * [Design](Server-Code-Design)
 * [System Architecture](System-Architecture)

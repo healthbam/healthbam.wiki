@@ -15,7 +15,6 @@
 1. Partner Survey Forms
     * Importing Data (if applicable)
     * Modifying Survey Questions
-1. Troubleshooting
 
 ##1. Basic Features
 ###1.1 Searching the Map
@@ -72,13 +71,9 @@ When a user already has Admin capabilities, the same icon will provide the optio
 ###2.5 Exporting Data
 To export the map data to a CSV file, click the "Reports" button on the left-hand sidebar. This will give you a choice of either a "Program Report" or "User Report." Clicking one of these will download a file to your local hard drive.
 
+## 3. Survey Forms
 
-
-
-
-
-
-
+TODO
 
 
 

@@ -25,7 +25,7 @@ The search function is available to all users, with or without logging in. It ca
 
 Users can search for programs by category (area), by the organization that sponsors the program, by counties being served, or by some combination of the three. Clicking “Filter Map” submits the search request.
 
-![image unavailable](resources/userManual/mapFiltered.jpg)(resources/userManual/mapFiltered.jpg)
+[![image unavailable](resources/userManual/mapFiltered.jpg)](resources/userManual/mapFiltered.jpg)
 
 The map will display all programs that fit the search criteria. A gold pin shows the location from which each program is administered. Counties served by the program are shaded purple. If the search criteria included a specific county, that county is outlined in gold.
 
@@ -33,30 +33,30 @@ The map will display all programs that fit the search criteria. A gold pin shows
 Additional details on programs or organizations can be obtained one of two ways:
 Click the gold pin representing the program and click “More Details.”
 
-![image unavailable](resources/userManual/gradyHospitalPin.jpg)(resources/userManual/gradyHospitalPin.jpg)
+[![image unavailable](resources/userManual/gradyHospitalPin.jpg)](resources/userManual/gradyHospitalPin.jpg)
 
 Go to the left-side toolbar beneath the Filter Map button. Clicking "Programs" or "Organizations" will bring up a list, and clicking an item in the list will give details on that item.
 
-![image unavailable](resources/userManual/mapProgOrgList.jpg)(resources/userManual/mapProgOrgList.jpg)
+[![image unavailable](resources/userManual/mapProgOrgList.jpg)](resources/userManual/mapProgOrgList.jpg)
 
 #2. Admin Features
 
 ##2.1 Logging In
 Users with Admin privileges can log in using their Google account username and password.
 
-![image unavailable](resources/userManual/mapLoggedIn.jpg)(resources/userManual/mapLoggedIn.jpg)
+[![image unavailable](resources/userManual/mapLoggedIn.jpg)](resources/userManual/mapLoggedIn.jpg)
 
 ###2.2 Creating A Program or Organization
 Create a new program by clicking the yellow button that appears on the lower right-hand corner of the map for logged-in admins. Fill the required information into the dialog window that appears.
 
 When creating a program affiliated with an organization that is not yet in the system, select "Create new organization" from the first drop-down menu in the "new program" dialog.
 
-![image unavailable](resources/userManual/newProgOrg.jpg)(resources/userManual/newProgOrg.jpg)
+[![image unavailable](resources/userManual/newProgOrg.jpg)](resources/userManual/newProgOrg.jpg)
 
 ###2.3 Editing or Deleting a Program or Organization
 To edit or delete an existing program or organization, go to the "More Details" page for that program or organization (see Section 1.2). For logged-in admins, two icons will appear in the upper-right-hand corner of the page. Click the trash can to delete the program or organization, or click the pen to edit the details.
 
-![image unavailable](resources/userManual/editProgram.jpg)(resources/userManual/editProgram.jpg)
+[![image unavailable](resources/userManual/editProgram.jpg)](resources/userManual/editProgram.jpg)
 
 ###2.4 Adding or Deleting an Admin
 Logged-in Admins may add new Admins or delete other Admins. (There is a single primary Superadmin that cannot be deleted.) To manage Admins, choose the "Users" option from the left-hand sidebar.
@@ -65,7 +65,7 @@ One way to add a new Admin is to click the gold (+) sign in the lower right-hand
 
 Another way is to have the prospective Admin log into the site using their Google username and password. This will add their account to the list of Users, though it will not give them any additional capabilities. To give the new user Admin capabilities, click the "Actions" icon on the right-hand side of the user's information in the list. This will give you the option to "Grant Admin" or "Delete User."
 
-![image unavailable](resources/userManual/grantAdmin.jpg)(resources/userManual/grantAdmin.jpg)
+[![image unavailable](resources/userManual/grantAdmin.jpg)](resources/userManual/grantAdmin.jpg)
 
 When a user already has Admin capabilities, the same icon will provide the option to "Revoke Admin." This will revert the user to the same status as users who don't log in.
 

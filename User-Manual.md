@@ -21,11 +21,11 @@
 ###1.1 Searching the Map
 The search function is available to all users, with or without logging in. It can be found on the left-side toolbar on the main screen:
 
-![](https://github.com/healthbam/healthbam/wiki/resources/userManual/map search options.jpg)
+[![image unavailable](resources/userManual/mapSearchOptions.jpg)](resources/userManual/mapSearchOptions.jpg)
 
 Users can search for programs by category (area), by the organization that sponsors the program, by counties being served, or by some combination of the three. Clicking “Filter Map” submits the search request.
 
-![image unavailable](![](https://github.com/healthbam/healthbam/wiki/resources/userManual/map filtered.jpg))
+![image unavailable](![](https://github.com/healthbam/healthbam/wiki/resources/userManual/mapFiltered.JPG))
 
 The map will display all programs that fit the search criteria. A gold pin shows the location from which each program is administered. Counties served by the program are shaded purple. If the search criteria included a specific county, that county is outlined in gold.
 
@@ -33,11 +33,11 @@ The map will display all programs that fit the search criteria. A gold pin shows
 Additional details on programs or organizations can be obtained one of two ways:
 Click the gold pin representing the program and click “More Details.”
 
-![](https://github.com/healthbam/healthbam/wiki/resources/userManual/grady hospital pin.jpg)
+![](https://github.com/healthbam/healthbam/wiki/resources/userManual/grady hospital pin.JPG)
 
 Go to the left-side toolbar beneath the Filter Map button. Clicking "Programs" or "Organizations" will bring up a list, and clicking an item in the list will give details on that item.
 
-![](https://github.com/healthbam/healthbam/wiki/resources/userManual/map prog org lists(2).jpg)
+![](https://github.com/healthbam/healthbam/wiki/resources/userManual/mapProgOrgList.jpg)
 
 
 #2. Admin Features

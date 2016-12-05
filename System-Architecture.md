@@ -1,1 +1,1 @@
-[![Architecture Diagram](resources/ArchitectureDiagram.jpg "Architecture Diagram")](resources/ArchitectureDiagram.jpg)
+[![Architecture Diagram](resources/architecture-diagrams/Architecture-Diagram.jpg "Architecture Diagram")](resources/architecture-diagrams/Architecture-Diagram.jpg)

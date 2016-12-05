@@ -2,6 +2,11 @@
 
 * [Architecture](resources/architecture-diagrams/Architecture-Diagram.jpg)
 
+# Sequence Diagrams
+
+* [Login](resources/sequence-diagrams/Login-Sequence-Diagram.jpg)
+* [Map Filtering](resources/sequence-diagrams/Maps-Sequence-Diagram.jpg)
+
 # Class Diagrams
 
 ## Domain Object Class Diagrams
@@ -17,7 +22,3 @@
 * [Authentication & Users](resources/class-diagrams/Authentication-and-User-Service-Class-Diagram.jpg)
 * [Map Query & KML](resources/class-diagrams/Map-Query-and-Kml-Service-Class-Diagram.jpg)
 
-# Sequence Diagrams
-
-* [Login](resources/sequence-diagrams/Login-Sequence-Diagram.jpg)
-* [Map Filtering](resources/sequence-diagrams/Maps-Sequence-Diagram.jpg)

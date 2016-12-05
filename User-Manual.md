@@ -1,19 +1,7 @@
-Instructions
-
-
-Each of the following deliverables should be tailored to your project. In other words, use your own discretion as to how much content is appropriate for each item. For example, the amount of content in your installation guide and user manual should be related to the actual complexity of the installation and the user interface, respectively. Be thorough, and complete.
-
-
-User Manual
-The user manual should provide detailed instructions for using the solution you are delivering to the client (at the user interface level). It may be appropriate to organize the user manual into sections for different user roles / clients, if it makes sense for your project (however, feel free to use whatever organizing scheme you feel is appropriate). Use screenshots to guide the user in how various operations can be performed. (2-4 pages minimum)
-
-
 # HMHB Resource Map
 # User Manual
 
-
 ## Table of Contents
-
 
 1. Basic Features
     * Search Features
@@ -29,22 +17,15 @@ The user manual should provide detailed instructions for using the solution you 
     * Modifying Survey Questions
 1. Troubleshooting
 
-
-
-
-
-
 ##1. Basic Features
 ###1.1 Searching the Map
 The search function is available to all users, with or without logging in. It can be found on the left-side toolbar on the main screen:
 
-[picture]
+![](https://github.com/healthbam/healthbam/wiki/resources/userManual/map search options.jpg)
 
 Users can search for programs by category (area), by the organization that sponsors the program, by counties being served, or by some combination of the three. Clicking “Filter Map” submits the search request.
 
-
-[picture]
-
+![image unavailable](![](https://github.com/healthbam/healthbam/wiki/resources/userManual/map filtered.jpg))
 
 The map will display all programs that fit the search criteria. A gold pin shows the location from which each program is administered. Counties served by the program are shaded purple. If the search criteria included a specific county, that county is outlined in gold.
 
@@ -52,11 +33,12 @@ The map will display all programs that fit the search criteria. A gold pin shows
 Additional details on programs or organizations can be obtained one of two ways:
 Click the gold pin representing the program and click “More Details.”
 
-[picture]
+![](https://github.com/healthbam/healthbam/wiki/resources/userManual/grady hospital pin.jpg)
 
 Go to the left-side toolbar beneath the Filter Map button. Clicking "Programs" or "Organizations" will bring up a list, and clicking an item in the list will give details on that item.
 
-[picture]
+![](https://github.com/healthbam/healthbam/wiki/resources/userManual/map prog org lists(2).jpg)
+
 
 #2. Admin Features
 

@@ -73,7 +73,15 @@ To export the map data to a CSV file, click the "Reports" button on the left-han
 
 ## 3. Survey Forms
 
-TODO
+Background: 
+* The fully envisioned system (Phase 2) will allow partners to enter organization and program information into the system; however, that info will not be visible on the M&I Map until it has been approved by someone with Administrator rights.
+
+* The initially constructed system (Phase 1) allows only someone with Administrator rights to enter organization and program information into the system (there is no approval process, and all information once entered is immediately visible on the M&I Map). 
+
+With the implementation of Phase 1, we are providing a Partner Survey Form for HMHB to distribute to partners. Partners can use this form to type all the information necessary to enter their organization and program information into the system. This will provide a standard method of gathering the necessary information from partners, for entry into the system. 
+
+* TODO When completed, the link to the Partner Survey Form will be placed here. 
+* TODO As part of turnover, invite someone with Administrator rights to collaborate on the Form, and give them Editor rights.
 
 
 

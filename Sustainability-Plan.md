@@ -8,7 +8,7 @@ and contributors would have an easier time carrying the torch.
 * We chose Java because it is one of the most popular languages based on the number of developers, libraries, etc. ( http://www.tiobe.com/tiobe-index/ )
 * We chose Spring because it is one of the most popular Java frameworks.
 * We chose Hibernate because it is the most popular Java ORM.
-* We chose PostrgreSql because it is a popular and free DMBS.
+* We chose PostrgreSql because it is a popular and free DBMS.
 * We chose AngularJS because it is one of the most popular JavaScript frameworks.
 
 Also see [Frameworks](Frameworks).

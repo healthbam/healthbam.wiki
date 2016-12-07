@@ -31,6 +31,23 @@ Note: If you don't have a base64 utility on your computer, you can base64 encode
 * https://www.base64encode.org/
 * http://base64encode.net/
 
+## Heroku DB Setup:
+
+TODO: maybe move the initial-data.sql and initial-schema.sql back to the spring-boot src/main/resources/data.sql and src/main/resources/schema.sql so this can happen automatically (you will have to figure out how to detect that the tables are already created and populated and not wipe the data every time)
+
+You need to populate the tables and initial data from step 1 in Heroku Setup.
+
+Note: This requires you to be a collaborator to the Heroku app.
+
+1. Clone the project: git clone git@github.com:healthbam/healthbam.git
+2. Make sure you have Heroku CLI / Toolbelt installed and setup: https://devcenter.heroku.com/articles/heroku-cli
+3. Add heroku as a remote: git remote add heroku https://git.heroku.com/hmhbga.git
+4. In the project's top level directory, run: heroku pg:psql
+5. In the psql prompt, run the initial schema script: DATABASE=> \i database/initial-schema.sql
+6. In the psql prompt, run the initial data script: DATABASE=> \i database/initial-data.sql
+7. Exit the psql prompt: DATABASE=> \q
+
+1. 
 ### (optional) Heroku - Auto-deploy
 
 1. In Deploy, setup GitHub as deployment method

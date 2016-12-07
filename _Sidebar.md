@@ -10,6 +10,7 @@
     * [Deployment to Production](Deployment-to-Production)
 * [User Stories](User-Stories)
 * [User Interface Design](User-Interface-Design)
+* [Phase 2 Design and Prototypes] (Phase 2 Design and Prototypes)
 * [Frameworks](Frameworks)
 * [Software Components](Software-Components)
     * [Client](Client-Overview)

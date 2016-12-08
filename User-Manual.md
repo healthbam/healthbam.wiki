@@ -30,18 +30,19 @@ The map will display all programs that fit the search criteria. A gold pin shows
 
 ###1.2 More Details
 Additional details on programs or organizations can be obtained one of two ways:
-Click the gold pin representing the program and click “More Details.”
+
+1) Click the gold pin representing the program and click “More Details.”
 
 [![image unavailable](resources/userManual/gradyHospitalPin.jpg)](resources/userManual/gradyHospitalPin.jpg)
 
-Go to the left-side toolbar beneath the Filter Map button. Clicking "Programs" or "Organizations" will bring up a list, and clicking an item in the list will give details on that item.
+2) Go to the left-side toolbar beneath the Filter Map button. Clicking "Programs" or "Organizations" will bring up a list, and clicking an item in the list will give details on that item.
 
 [![image unavailable](resources/userManual/mapProgOrgList.jpg)](resources/userManual/mapProgOrgList.jpg)
 
 #2. Admin Features
 
 ##2.1 Logging In
-Users with Admin privileges can log in using their Google account username and password.
+Users with Admin privileges can log in using their Google account username and password. This will give them access to additional features.
 
 [![image unavailable](resources/userManual/mapLoggedIn.jpg)](resources/userManual/mapLoggedIn.jpg)
 

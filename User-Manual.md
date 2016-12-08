@@ -13,8 +13,6 @@
     * Adding or Deleting an Admin
     * Exporting Data to File
 1. Partner Survey Forms
-    * Importing Data (if applicable)
-    * Modifying Survey Questions
 
 ##1. Basic Features
 ###1.1 Searching the Map

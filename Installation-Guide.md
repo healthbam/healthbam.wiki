@@ -33,8 +33,6 @@ Note: If you don't have a base64 utility on your computer, you can base64 encode
 
 ## Heroku DB Setup:
 
-TODO: [Issue #325](https://github.com/healthbam/healthbam/issues/325) - Maybe move the initial-data.sql and initial-schema.sql back to the spring-boot src/main/resources/data.sql and src/main/resources/schema.sql so this can happen automatically (you will have to figure out how to detect that the tables are already created and populated and not wipe the data every time)
-
 You need to populate the tables and initial data from step 1 in Heroku Setup.
 
 Note: This requires you to be a collaborator to the Heroku app.

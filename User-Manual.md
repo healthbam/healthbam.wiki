@@ -79,8 +79,8 @@ Background:
 
 With the implementation of Phase 1, we are providing a Partner Survey Form for HMHB to distribute to partners. Partners can use this form to type all the information necessary to enter their organization and program information into the system. This will provide a standard method of gathering the necessary information from partners, for entry into the system. 
 
-* TODO When completed, the link to the Partner Survey Form will be placed here. 
-* TODO As part of turnover, invite someone with Administrator rights to collaborate on the Form, and give them Editor rights.
+* [Click here for the Partner Survey Form](https://docs.google.com/forms/d/13CrWtAD4dQBd0w5dN00l5QoYgFnFrBnQJgdv4lTGkr0/edit)
+* hmhbga@gmail.com has been invited to collaborate on this Form, and has Editor rights.
 
 
 

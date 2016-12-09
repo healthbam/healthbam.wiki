@@ -8,4 +8,6 @@ The HealthBAM team has also developed a preliminary design of the user interface
 
 The final version of the prototype may be accessed from (and run on) any computer with a web browser and an internet connection. [Click here to access the Phase 2 Interactive Prototype](http://2nngfj.axshare.com/#c=1&p=1b_startmenu)
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/81G8Sq6rHpw" frameborder="0" allowfullscreen></iframe>
+
 TODO Written description to accompany the Phase 2 Interactive Prototype

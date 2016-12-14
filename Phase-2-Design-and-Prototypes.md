@@ -14,3 +14,4 @@ In addition to the developed Phase 1 system, the HealthBAM team has also develop
 
 The final version of the prototype may be accessed from (and run on) any computer with a web browser and an internet connection. [Click here to access the Axure Phase 2 Interactive Prototype](http://2nngfj.axshare.com/#c=1&p=1b_startmenu)
 
+[![Phase 2 Workflow](resources/Phase2Workflow.png "Poster")](resources/Phase2Workflow.png)

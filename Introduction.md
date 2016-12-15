@@ -14,11 +14,9 @@ The following workflow describes the expected work process, and what part the M&
 
 [![Phase1Workflow](resources/Phase1Workflow.png)](resources/Phase1Workflow.png)
 
-[![Phase2Workflow](resources/Phase2Workflow.png)](resources/Phase2Workflow.png)
-
 * Our **Partners** start the process; these are people working at partner organizations. They gather information and write descriptions of their organization and the programs they offer. With the Phase 1 Implementation, Partners will enter this information into a Google Form, which will forward the data to **HMHBGA administrators** (labeled **Admin** on the workflow). 
 
 * Before entering the data, Admin will review, possibly edit, and approve the information provided by Partners. Then the Admin will enter the information into the M&I Map application.  
 
-* Once information is entered, Program and Organizations information are available on the Map for viewing and inquiry by the **Public** and by **Advocates**. Up to this point, the Partner and Admin roles will be carried out in offices, and system access will use laptops or desktops. By comparison, viewing and inquiry will support both mobile and stationary devices.
+* Once information is entered, Program and Organizations information are available on the Map for viewing and inquiry by **Advocates**, and by the general **Public**. Up to this point, the Partner and Admin roles will be carried out in offices, and system access will use laptops or desktops. By comparison, viewing and inquiry will support both mobile and stationary devices.
 

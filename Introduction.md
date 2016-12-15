@@ -25,6 +25,19 @@ The following workflow describes the expected work process, and what part the M&
 To understand the functions/features that the M&I Map System (Phase 1) can perform, please refer to the following sections of this Wiki: 
 
 * [User Stories](User-Stories): a list of the features of the system
-* [User Manual](User-Manual): a description of how to operate the system
+* [User Manual](User-Manual): a description of how to use the features of the system
 
 The remainder of this document is targeted to the needs of software developers who need to understand the architecture and construction of the software. 
+
+## Software Architecture of the M&I Map System
+
+To understand the Software Architecture of the M&I Map System software, please refer to the following sections of this Wiki:
+
+* [System Architecture](System-Architecture)
+* [Client](Client-Overview)
+* [Server](Server-Overview)
+* [Design](Server-Code-Design): contains sequence and class diagrams
+* [Frameworks](Frameworks): provides both an inventory of the many tools used to construct this project, and a link for each tool to provide more information.
+
+
+The next section of this document recommends how to manage future changes to the M&I Map System software. 

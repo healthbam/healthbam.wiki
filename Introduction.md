@@ -27,7 +27,7 @@ To understand the functions/features that the M&I Map System (Phase 1) can perfo
 * [User Stories](User-Stories): a list of the features of the system
 * [User Manual](User-Manual): a description of how to use the features of the system
 
-The remainder of this document is targeted to the needs of software developers who need to understand the architecture and construction of the software. 
+The remainder of this document is targeted to software developers who need to understand the architecture and construction of the software. 
 
 ## Software Architecture of the M&I Map System
 

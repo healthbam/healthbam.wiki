@@ -18,4 +18,17 @@ The following workflow describes the expected work process, and what part the M&
 
 * Once approved, program and organization information are available on the Map for viewing and inquiry by Advocates, and by the general Public. In Phase 2, we continue to expect that the Partner and Admin roles will be carried out on laptops or desktops, and that viewing and inquiry will support both mobile and stationary devices.
 
-## Planned Features to be Added in Phase 2
+## Features Planned to be Added in Phase 2
+
+### A partner can create/edit/update programs and organizations. 
+We envision in Phase 2 that partners will enter data through forms identical to the forms used by Admin for Phase 1 entry. (We recommend that this be confirmed by recruiting some partners to participate in a “usability test”, where they can enter information into the Phase 1 system to determine if changes to the user interface will necessary to support partners. This could be done by creating a demo/test system in which these partners are given admin authority.)
+
+For Phase 2, we expect a second set of database tables would be created that are identical to the current tables; these would hold partner entries that are awaiting approval. Note that if the logged-in user is an Admin, entries should continue to go directly to the original set of database tables, which will continue to be used to support inquiries on the Map.
+
+### The system notifies the Admin that there are partner entries to review.
+In Phase 2, the final step of storing partner entries into the “awaiting approval tables” should generate an active notification to Admin (most likely an email). The next user story also includes a passive notification: when the Admin looks to see if there are entries to process, a list will be displayed.
+
+### An admin user can approve, edit, place on hold, or reject partner entries.
+A prototype of the Phase 2 approval process has been developed and reviewed with HMHB personnel. This prototype starts with the Admin viewing a list of partner entries to process, and walks through two scenarios: placing a partner entry on hold (including setting a status and entering a reminder note), and approving a partner entry. Click here to view a brief video walkthrough of the prototype for Phase 2 Approval. The final version of the prototype may be accessed from (and run on) any computer with a web browser and an internet connection. Click here to access the Axure Phase 2 Interactive Prototype.
+
+In the Phase 2 approval process, when an Admin approves a request, the appropriate rows from the “awaiting approval tables” will be deleted, at the same time as the corresponding rows are inserted into the “approved tables” (which the production M&I Map inquires against).

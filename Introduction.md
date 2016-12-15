@@ -6,7 +6,7 @@ The **Healthy Mothers, Healthy Babies Coalition of Georgia** is a coalition of o
 
 The **Maternal & Infant (M&I) Map** will provide decision support for advocates seeking better recognition and additional funding for programs. For more background about the M&I map application, see our overview poster
 
-The initial project team refers to the system, as currently implemented, as **Phase 1**. The initial project team has recommended an extended set of capabilities, referred to as **Phase 2**, that we were not able to develop in the original timeframe. More description of Phase 2 is available at [Phase 2 Design and Prototypes](Phase 2 Design and Prototypes) and in the **Advice for Next Steps** section.
+The system, as currently implemented, is throughout this document referred to as **Phase 1**. This is to distinguish between the current implementation and an extended set of capabilities, referred to as **Phase 2**, that we were not able to develop in the original timeframe. The Phase 2 workflow and features are further described in [Phase 2 Design and Prototypes](Phase 2 Design and Prototypes), and in the **Advice for Next Steps** section of this document.
 
 ## Description of the M&I Map Process (Phase 1)
 
@@ -20,3 +20,11 @@ The following workflow describes the expected work process, and what part the M&
 
 * Once information is entered, Program and Organizations information are available on the Map for viewing and inquiry by **Advocates**, and by the general **Public**. Up to this point, the Partner and Admin roles will be carried out in offices, and system access will use laptops or desktops. By comparison, viewing and inquiry will support both mobile and stationary devices.
 
+## Functions and features of the M&I Map System (Phase 1) 
+
+To understand the functions/features that the M&I Map System (Phase 1) can perform, please refer to the following sections of this Wiki: 
+
+* User Stories (a list of the features of the system)
+* User Manual (a description of how to operate the system)
+
+The remainder of this document is targeted to the needs of software developers who need to understand the architecture and construction of the software. 

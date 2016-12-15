@@ -6,7 +6,7 @@ The **Healthy Mothers, Healthy Babies Coalition of Georgia** is a coalition of o
 
 The **Maternal & Infant (M&I) Map** will provide decision support for advocates seeking better recognition and additional funding for programs. For more background about the M&I map application, see our overview poster
 
-The system, as currently implemented, is throughout this document referred to as **Phase 1**. This is to distinguish between the current implementation and an extended set of capabilities, referred to as **Phase 2**, that we were not able to develop in the original timeframe. The Phase 2 workflow and features are further described in [Phase 2 Design and Prototypes](Phase 2 Design and Prototypes), and in the **Advice for Next Steps** section of this document.
+The system, as currently implemented, is throughout this document referred to as **Phase 1**. This is to distinguish between the current implementation and an extended set of capabilities, referred to as **Phase 2**, that we were not able to develop in the original timeframe. The Phase 2 workflow and features are further described in [Phase 2 Design and Prototypes](Phase 2 Design and Prototypes), and in the **Advice for Next Steps** document.
 
 ## Description of the M&I Map Process (Phase 1)
 
@@ -14,7 +14,7 @@ The following workflow describes the expected work process, and what part the M&
 
 [![Phase1Workflow](resources/Phase1Workflow.png)](resources/Phase1Workflow.png)
 
-* Our **Partners** start the process; these are people working at partner organizations. They gather information and write descriptions of their organization and the programs they offer. With the Phase 1 Implementation, Partners will enter this information into a Google Form, which will forward the data to **HMHBGA administrators** (labeled **Admin** on the workflow). 
+* **Partners** start the process; these are people working at partner organizations. They gather information and write descriptions of their organization and the programs they offer. With the Phase 1 Implementation, Partners will enter this information into a Google Form, which will forward the data to **HMHBGA administrators** (labeled **Admin** on the workflow). 
 
 * Before entering the data, Admin will review, possibly edit, and approve the information provided by Partners. Then the Admin will enter the information into the M&I Map application.  
 

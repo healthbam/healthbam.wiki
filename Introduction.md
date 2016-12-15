@@ -24,7 +24,7 @@ The following workflow describes the expected work process, and what part the M&
 
 To understand the functions/features that the M&I Map System (Phase 1) can perform, please refer to the following sections of this Wiki: 
 
-* User Stories (a list of the features of the system)
-* User Manual (a description of how to operate the system)
+* [User Stories](User-Stories): a list of the features of the system
+* [User Manual](User-Manual): a description of how to operate the system
 
 The remainder of this document is targeted to the needs of software developers who need to understand the architecture and construction of the software. 

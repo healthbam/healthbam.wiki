@@ -1,4 +1,4 @@
-The beginning of this document broadly describes the M&I Map application in terms and language suitable for the needs of both business and technical professionals. 
+The beginning of this document broadly describes the M&I Map application in terms and language suitable for the needs of both business and technical professionals, and also serves as an introduction to the documentation contained throughout the Wiki. Some of this introductory material is described at a higher level in the [Poster](Poster). 
 
 # Introduction to the M&I Map 
 
@@ -39,5 +39,4 @@ To understand the Software Architecture of the M&I Map System software, please r
 * [Design](Server-Code-Design): contains sequence and class diagrams
 * [Frameworks](Frameworks): provides both an inventory of the many tools used to construct this project, and a link for each tool to provide more information.
 
-
-The next section of this document recommends how to manage future changes to the M&I Map System software. 
+For recommendations on how to manage future changes to the M&I Map System software, see  

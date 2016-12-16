@@ -1,4 +1,6 @@
-This document is targeted to software developers who need to understand the expectations for, and assumptions about, Phase 2. Please see [Introduction](Introduction) for a overview description of the M&I Map application (as implemented in Phase 1) in terms and language suitable for the needs of both business and technical professionals
+This document is targeted to software developers who need to understand the expectations for, and assumptions about, Phase 2. 
+
+Please see [Introduction](Introduction) for a overview description of the M&I Map application (as implemented in Phase 1).
 
 # Advice for Next Steps 
 
@@ -35,10 +37,10 @@ For Phase 2, we expect a second set of database tables would be created that are
 In Phase 2, the final step of storing partner entries into the “awaiting approval tables” should generate an active notification to Admin (most likely an email). The next user story also includes a passive notification: when the Admin looks to see if there are entries to process, a list will be displayed.
 
 ### An admin user can approve, edit, place on hold, or reject partner entries.
-A prototype of the Phase 2 approval process has been developed and reviewed with HMHB personnel. This prototype starts with the Admin viewing a list of partner entries to process, and walks through two scenarios: placing a partner entry on hold (including setting a status and entering a reminder note), and approving a partner entry. [Click here to view a brief video walkthrough](https://youtu.be/81G8Sq6rHpw) of the prototype for Phase 2 Approval. The final version of the prototype may be accessed from (and run on) any computer with a web browser and an internet connection. [Click here to access the Axure Phase 2 Interactive Prototype](http://2nngfj.axshare.com/#c=1&p=1b_startmenu)
+A prototype of the Phase 2 approval process has been developed and reviewed with HMHB personnel. This prototype starts with the Admin viewing a list of partner entries to process, and walks through two scenarios: placing a partner entry on hold (including setting a status and entering a reminder note), and approving a partner entry. [Click here to view a brief video walkthrough](https://youtu.be/81G8Sq6rHpw) of the prototype for Phase 2 Approval, or [click here to run the Axure Phase 2 Interactive Prototype](http://2nngfj.axshare.com/#c=1&p=1b_startmenu); the prototype may be accessed from (and run on) any computer with a web browser and an internet connection. 
 
-In the Phase 2 approval process, when an Admin approves a request, the appropriate rows from the “awaiting approval tables” will be deleted, at the same time as the corresponding rows are inserted into the “approved tables” (which the production M&I Map inquires against).
+In the Phase 2 approval process, when an Admin approves a request, the appropriate rows from the “awaiting approval tables” will be deleted, at the same time as the corresponding rows are inserted into the “approved tables” (against which the production M&I Map inquires).
 
 ## About the prototype of Phase 2 (Approvals)
 
-Please see [Phase 2 Prototype](Phase 2 Prototype) for a description of the design process used while constructing  the prototype of the Phase 2 (Approvals) prototype, and details of how the prototype was constructed. 
+Please see [Phase 2 Prototype](Phase 2 Prototype) for a description of the design process that resulted in the prototype of the Phase 2 approval process, and for details of how the prototype was constructed. 

@@ -4,7 +4,7 @@ This document is targeted to software developers who need to understand the expe
 
 ## How to manage future software changes: 
 
-* Before beginning, team members should become familiar with the material in the wiki, and with git and GitHub.
+* Before beginning, team members should become familiar with the material in the wiki, and with [git](https://git-scm.com/) and [GitHub](https://github.com/).
 * The [Development Guide](Development-Guide) (in several sections) further orients team members, and describes the setup processes new team members will need to accomplish prior to contributing to the software.
 * Specifically, the [Contributing Guide](../blob/master/CONTRIBUTING.md) (the CONTRIBUTING.md file in the repository) describes a method of managing the changes to the M&I Map software, by creating a new Issue to request (identify) a feature, committing (changed) code against that Issue, and then seeking review and approval from fellow team members. 
 

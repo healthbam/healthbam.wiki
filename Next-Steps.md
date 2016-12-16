@@ -16,7 +16,7 @@ The following workflow describes the expected work process, and what part the M&
 
 * In Phase 2, Partners (people working at partner organizations) still start the process. They still gather information and write descriptions of their organization and the programs they offer, however in Phase 2 they will enter this information directly into the M&I Map system. However, before the information is available for inquiry or viewing by the public or advocates, an Administrator at HMHB must review, possibly edit, and approve it.
 
-* In Phase 2, the M&I Map will notify Admin that new program or organization information has been submitted. Admin then reviews and approves the information, editing as necessary. 
+* In Phase 2, the M&I Map system will notify Admin that new program or organization information has been submitted. Admin then reviews and approves the information, editing as necessary. 
 
 * Once approved, program and organization information are available on the Map for viewing and inquiry by Advocates, and by the general Public. In Phase 2, we continue to expect that the Partner and Admin roles will be carried out on laptops or desktops, and that viewing and inquiry will support both mobile and stationary devices.
 

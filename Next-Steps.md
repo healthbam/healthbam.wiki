@@ -26,7 +26,7 @@ The following workflow describes the expected work process, and what part the M&
 We envision in Phase 2 that partners will create/edit/update programs and organizations through a user interface  identical to the user interface used by Admin for Phase 1 entry. 
 
 * We recommend that, before proceeding, the usability by partners be confirmed, or identify if changes to the user interface will necessary to support partners.  
-* We suggest that this usability test can accomplished by creating a test instance on Heroku, running the current production code but updating a test database. 
+* We suggest that this usability test can be accomplished by creating a test instance on Heroku, running the current production code but updating a test database. 
 * Partners recruited to participate in the usability test can be given admin authority in the test instance, and then enter information into the test instance. This will test the assumption that partners (who may enter data less frequently) will find the system as usable, as compared to Admins (who will enter data more frequently during Phase 1).
 
 For Phase 2, we expect a second set of database tables would be created that are identical to the current tables; these would hold partner entries that are awaiting approval. Note that if the logged-in user is an Admin, entries should continue to go directly to the original set of database tables, which will continue to be used to support inquiries on the Map.

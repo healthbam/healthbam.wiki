@@ -1,3 +1,5 @@
+This document is targeted to software developers who need to understand the expectations for, and assumptions about, Phase 2. Please see [Introduction](Introduction) for a overview description of the M&I Map application (as implemented in Phase 1) in terms and language suitable for the needs of both business and technical professionals
+
 # Advice for Next Steps 
 
 ## How to manage future software changes: 

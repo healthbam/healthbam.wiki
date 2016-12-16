@@ -1,4 +1,6 @@
-In addition to the developed Phase 1 system described in [Introduction](Introduction), the HealthBAM team has also developed a preliminary design of the user interface that Administrators would use to review and approve information submitted by partners in Phase 2. For more details about Phase 2, see [Next Steps](Next Steps).
+This document is targeted to designers and software developers who need to understand how the Phase 2 Prototype (Approval) was developed. 
+
+For a more general description of Phase 2 (such as assumptions and expected features), see [Next Steps](Next Steps).
 
 #The Design Process for the Phase 2 Prototype (Approval)
 

@@ -18,7 +18,9 @@ The following workflow describes the expected work process, and what part the M&
 
 * Before entering the data, Admin will review, possibly edit, and approve the information provided by Partners. Then the Admin will enter the information into the M&I Map application.  
 
-* Once information is entered, Program and Organizations information are available on the Map for viewing and inquiry by **Advocates**, and by the general **Public**. Up to this point, the Partner and Admin roles will be carried out in offices, and system access will use laptops or desktops. By comparison, viewing and inquiry will support both mobile and stationary devices.
+* Once information is entered, program and organization information are available on the Map for viewing and inquiry by **Advocates**, and by the general **Public**. 
+
+We expect the Partner and Admin roles will be carried out in offices, using laptops or desktops (stationary devices) to access the M&I Map. By comparison, we expect that viewing and inquiry of the M&I Map will need to support both mobile and stationary devices.
 
 ## Functions and features of the M&I Map System (Phase 1) 
 

@@ -6,7 +6,7 @@ The **Healthy Mothers, Healthy Babies Coalition of Georgia** is a coalition of o
 
 The **Maternal & Infant (M&I) Map** will provide decision support for advocates seeking better recognition and additional funding for programs. For more background about the M&I map application, see our overview poster
 
-The system, as currently implemented, is referred to as **Phase 1** throughout this document. This is to distinguish between the current implementation and an extended set of capabilities, referred to as **Phase 2**, that we were not able to develop in the original timeframe. The Phase 2 workflow and features are further described in [Phase 2 Design and Prototypes](Phase 2 Design and Prototypes), and in the **Advice for Next Steps** document.
+The system, as currently implemented, is referred to as **Phase 1** throughout this document. This is to distinguish between the current implementation and an extended set of capabilities, referred to as **Phase 2**, that the original project team identified but were not able to develop in the original timeframe. The Phase 2 workflow and features are described in [Next Steps](Next Steps).
 
 ## Description of the M&I Map Process (Phase 1)
 

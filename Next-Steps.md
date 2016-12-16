@@ -23,7 +23,11 @@ The following workflow describes the expected work process, and what part the M&
 ## Features Planned to be Added in Phase 2
 
 ### A partner can create/edit/update programs and organizations. 
-We envision in Phase 2 that partners will enter data through forms identical to the forms used by Admin for Phase 1 entry. (We recommend that this be confirmed by recruiting some partners to participate in a “usability test”, where they can enter information into the Phase 1 system to determine if changes to the user interface will necessary to support partners. This could be done by creating a demo/test system in which these partners are given admin authority.)
+We envision in Phase 2 that partners will create/edit/update programs and organizations through a user interface  identical to the user interface used by Admin for Phase 1 entry. 
+
+* We recommend that, before proceeding, the usability by partners be confirmed, or identify if changes to the user interface will necessary to support partners.  
+* We suggest that this usability test can accomplished by creating a test instance on Heroku, running the current production code but updating a test database. 
+* Partners recruited to participate in the usability test can be given admin authority in the test instance, and then enter information into the test instance. This will test the assumption that partners (who may enter data less frequently) will find the system as usable, as compared to Admins (who will enter data more frequently during Phase 1).
 
 For Phase 2, we expect a second set of database tables would be created that are identical to the current tables; these would hold partner entries that are awaiting approval. Note that if the logged-in user is an Admin, entries should continue to go directly to the original set of database tables, which will continue to be used to support inquiries on the Map.
 
@@ -35,6 +39,6 @@ A prototype of the Phase 2 approval process has been developed and reviewed with
 
 In the Phase 2 approval process, when an Admin approves a request, the appropriate rows from the “awaiting approval tables” will be deleted, at the same time as the corresponding rows are inserted into the “approved tables” (which the production M&I Map inquires against).
 
-## About the prototype of the Phase 2 approval process
+## About the prototype of Phase 2 (Approvals)
 
-Please see [Phase 2 Prototype](Phase 2 Prototype).
+Please see [Phase 2 Prototype](Phase 2 Prototype) for a description of the design process used while constructing  the prototype of the Phase 2 (Approvals) prototype, and details of how the prototype was constructed. 

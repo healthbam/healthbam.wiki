@@ -34,3 +34,7 @@ In Phase 2, the final step of storing partner entries into the “awaiting appro
 A prototype of the Phase 2 approval process has been developed and reviewed with HMHB personnel. This prototype starts with the Admin viewing a list of partner entries to process, and walks through two scenarios: placing a partner entry on hold (including setting a status and entering a reminder note), and approving a partner entry. [Click here to view a brief video walkthrough](https://youtu.be/81G8Sq6rHpw) of the prototype for Phase 2 Approval. The final version of the prototype may be accessed from (and run on) any computer with a web browser and an internet connection. [Click here to access the Axure Phase 2 Interactive Prototype](http://2nngfj.axshare.com/#c=1&p=1b_startmenu)
 
 In the Phase 2 approval process, when an Admin approves a request, the appropriate rows from the “awaiting approval tables” will be deleted, at the same time as the corresponding rows are inserted into the “approved tables” (which the production M&I Map inquires against).
+
+## About the prototype of the Phase 2 approval process
+
+Please see [Phase 2 Prototype](Phase 2 Prototype).

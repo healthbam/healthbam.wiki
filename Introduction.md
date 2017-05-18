@@ -41,4 +41,4 @@ To understand the Software Architecture of the M&I Map System software, please r
 * [Design](Server-Code-Design): contains sequence and class diagrams
 * [Frameworks](Frameworks): provides an inventory of the many tools used to construct this project, with links for each tool to provide additional detail.
 
-For recommendations on how to manage future changes to the M&I Map System software, see [Next Steps](Next Steps). 
+For recommendations on how to manage future changes to the M&I Map System software, see [Next Steps](Next-Steps). 

@@ -17,5 +17,5 @@
     * [Server](Server-Overview)
         * [Design](Server-Code-Design)
 * [System Architecture](System-Architecture)
-* [Next Steps](Next Steps)
-    * [Phase 2 Prototype] (Phase 2 Prototype)
+* [Next Steps](Next-Steps)
+    * [Phase 2 Prototype] (Phase-2-Prototype)

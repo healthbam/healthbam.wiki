@@ -2,7 +2,7 @@ This document is targeted to designers and software developers who need to under
 
 For a more general description of Phase 2 (such as assumptions and expected features), see [Next Steps](Next-Steps).
 
-#The Design Process for the Phase 2 Prototype (Approval)
+### The Design Process for the Phase 2 Prototype (Approval)
 
 * The first stage of design was to iteratively review wireframes (initial screen designs) with HMHB leaders and incorporating their feedback into the next version. (The first wireframes were pencil-and-paper sketches; following iterations were developed in [Sketch](https://www.sketchapp.com/).)
 * In the next stage of design, the final versions of the wireframes were used to construct a medium-fidelity interactive prototype. (Separate prototypes were developed with [Axure](http://www.axure.com/) and [InVision](https://www.invisionapp.com/), each using images created from [Sketch](https://www.sketchapp.com/)).  

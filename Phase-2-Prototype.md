@@ -1,6 +1,6 @@
 This document is targeted to designers and software developers who need to understand how the Phase 2 Prototype (Approval) was developed. 
 
-For a more general description of Phase 2 (such as assumptions and expected features), see [Next Steps](Next Steps).
+For a more general description of Phase 2 (such as assumptions and expected features), see [Next Steps](Next-Steps).
 
 #The Design Process for the Phase 2 Prototype (Approval)
 

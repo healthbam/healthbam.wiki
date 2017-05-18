@@ -43,4 +43,4 @@ In the Phase 2 approval process, when an Admin approves a request, the appropria
 
 ## About the prototype of Phase 2 (Approvals)
 
-Please see [Phase 2 Prototype](Phase 2 Prototype) for a description of the design process that resulted in the prototype of the Phase 2 approval process, and for details of how the prototype was constructed. 
+Please see [Phase 2 Prototype](Phase-2-Prototype) for a description of the design process that resulted in the prototype of the Phase 2 approval process, and for details of how the prototype was constructed. 

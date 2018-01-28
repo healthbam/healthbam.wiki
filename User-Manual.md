@@ -14,8 +14,8 @@
     * Exporting Data to File
 1. Partner Survey Forms
 
-##1. Basic Features
-###1.1 Searching the Map
+## 1. Basic Features
+### 1.1 Searching the Map
 The search function is available to all users, with or without logging in. It can be found on the left-side toolbar on the main screen:
 
 [![image unavailable](resources/userManual/mapSearchOptions.jpg)](resources/userManual/mapSearchOptions.jpg)
@@ -26,7 +26,7 @@ Users can search for programs by category (area), by the organization that spons
 
 The map will display all programs that fit the search criteria. A gold pin shows the location from which each program is administered. Counties served by the program are shaded purple. If the search criteria included a specific county, that county is outlined in gold.
 
-###1.2 More Details
+### 1.2 More Details
 Additional details on programs or organizations can be obtained one of two ways:
 
 1) Click the gold pin representing the program and click “More Details.”
@@ -37,26 +37,26 @@ Additional details on programs or organizations can be obtained one of two ways:
 
 [![image unavailable](resources/userManual/mapProgOrgList.jpg)](resources/userManual/mapProgOrgList.jpg)
 
-#2. Admin Features
+# 2. Admin Features
 
-##2.1 Logging In
+## 2.1 Logging In
 Users with Admin privileges can log in using their Google account username and password. This will give them access to additional features.
 
 [![image unavailable](resources/userManual/mapLoggedIn.jpg)](resources/userManual/mapLoggedIn.jpg)
 
-###2.2 Creating A Program or Organization
+### 2.2 Creating A Program or Organization
 Create a new program by clicking the yellow button that appears on the lower right-hand corner of the map for logged-in admins. Fill the required information into the dialog window that appears.
 
 When creating a program affiliated with an organization that is not yet in the system, select "Create new organization" from the first drop-down menu in the "new program" dialog.
 
 [![image unavailable](resources/userManual/newProgOrg.jpg)](resources/userManual/newProgOrg.jpg)
 
-###2.3 Editing or Deleting a Program or Organization
+### 2.3 Editing or Deleting a Program or Organization
 To edit or delete an existing program or organization, go to the "More Details" page for that program or organization (see Section 1.2). For logged-in admins, two icons will appear in the upper-right-hand corner of the page. Click the trash can to delete the program or organization, or click the pen to edit the details.
 
 [![image unavailable](resources/userManual/editProgram.jpg)](resources/userManual/editProgram.jpg)
 
-###2.4 Adding or Deleting an Admin
+### 2.4 Adding or Deleting an Admin
 Logged-in Admins may add new Admins or delete other Admins. (There is a single primary Superadmin that cannot be deleted.) To manage Admins, choose the "Users" option from the left-hand sidebar.
 
 One way to add a new Admin is to click the gold (+) sign in the lower right-hand corner and enter the new Admin's email address. The new Admin will then be able to log in.
@@ -67,7 +67,7 @@ Another way is to have the prospective Admin log into the site using their Googl
 
 When a user already has Admin capabilities, the same icon will provide the option to "Revoke Admin." This will revert the user to the same status as users who don't log in.
 
-###2.5 Exporting Data
+### 2.5 Exporting Data
 To export the map data to a CSV file, click the "Reports" button on the left-hand sidebar. This will give you a choice of either a "Program Report" or "User Report." Clicking one of these will download a file to your local hard drive.
 
 ## 3. Survey Forms
@@ -81,10 +81,3 @@ With the implementation of Phase 1, we are providing a Partner Survey Form for H
 
 * [Click here for the Partner Survey Form](https://docs.google.com/forms/d/13CrWtAD4dQBd0w5dN00l5QoYgFnFrBnQJgdv4lTGkr0/edit)
 * hmhbga@gmail.com has been invited to collaborate on this Form, and has Editor rights.
-
-
-
-
-
-
-
